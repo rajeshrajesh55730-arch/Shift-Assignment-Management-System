@@ -318,7 +318,7 @@ Shift-Assignment-Management-System/
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/HEMAVARDHAN-09/Shift-Assignment-Management-System.git
+ggit clone https://github.com/rajeshrajesh55730-arch/Shift-Assignment-Management-System.git
 cd Shift-Assignment-Management-System
 ```
 
